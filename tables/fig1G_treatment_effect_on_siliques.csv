@@ -1,0 +1,2 @@
+"test","chisq","df","P","n_plants","n_accessions"
+"LRT: negative binomial GLMM siliques (survivors) ~ treatment (14 levels) vs intercept only; random: zone, tray, accession",86.1,13,7.6e-13,12276,245

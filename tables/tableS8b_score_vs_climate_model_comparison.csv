@@ -1,0 +1,15 @@
+"trmt","c_hat","QAIC_score","QAIC_climatePCs","QAIC_score_climatePCs","dQAIC_score","dQAIC_climatePCs","dQAIC_score_climatePCs","best_model","F_score_beyond_climate","df1_score","df2","P_score_beyond_climate","F_climate_beyond_score","df1_climate","P_climate_beyond_score","P_score_beyond_climate_BH","P_climate_beyond_score_BH"
+"-50% CA",1.33,370,347,291,78.9,56.4,0,"Score + climate PCs",58.4,1,240,5e-13,28.3,3,1e-15,6.2e-12,7.3e-15
+"Natural CA",1.26,398,329,300,97.8,28.9,0,"Score + climate PCs",30.9,1,240,7.2e-08,34.6,3,1.3e-18,2.5e-07,1.8e-17
+"Monthly min",1.33,168,165,157,11.4,8.47,0,"Score + climate PCs",10.5,1,240,0.0014,5.81,3,0.00076,0.0024,0.0018
+"Monthly med",1.39,238,251,219,18.5,32,0,"Score + climate PCs",34,1,240,1.8e-08,8.15,3,3.4e-05,8.2e-08,0.00012
+"Monthly max",1.33,245,272,217,27.5,55,0,"Score + climate PCs",57,1,240,8.9e-13,11.2,3,6.9e-07,6.2e-12,3.2e-06
+"Biweekly min",1.76,148,137,136,12.5,1.27,0,"Score + climate PCs",3.27,1,240,0.072,6.18,3,0.00046,0.1,0.0013
+"Biweekly med",1.11,160,177,158,2.18,19.9,0,"Score + climate PCs",21.9,1,240,4.9e-06,2.73,3,0.045,1.4e-05,0.057
+"Biweekly max",1.14,220,222,212,7.89,10.3,0,"Score + climate PCs",12.3,1,240,0.00054,4.63,3,0.0036,0.0011,0.0063
+"Weekly min",1.67,186,203,190,0,17.1,4.41,"Score",14.7,1,240,0.00016,0.531,3,0.66,0.00038,0.66
+"Weekly med",0.956,193,189,191,4.03,0,1.86,"Climate PCs",0.135,1,240,0.71,2.72,3,0.045,0.83,0.057
+"Weekly max",1.2,196,198,200,0,2.17,3.57,"Score",0.603,1,240,0.44,0.81,3,0.49,0.56,0.53
+"Daily min",0.831,231,225,223,8.45,2.48,0,"Score + climate PCs",4.48,1,240,0.035,4.82,3,0.0028,0.055,0.0057
+"Daily med",1.14,169,170,172,0,0.86,2.86,"Score",0.000766,1,240,0.98,1.05,3,0.37,0.98,0.43
+"Daily max",0.965,187,181,183,6.47,0,1.92,"Climate PCs",0.0844,1,240,0.77,3.52,3,0.016,0.83,0.025

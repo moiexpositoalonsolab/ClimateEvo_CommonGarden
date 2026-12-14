@@ -1,0 +1,137 @@
+"tray","trmt","hyp","risk","N1","N2","log_lambda"
+22,"Daily max","low polygenic score","high-risk",50,820,2.79728133483015
+23,"Daily max","high mutation load","high-risk",51,1280,3.22278972418934
+27,"Daily max","high polygenic score","low-risk",53,3100,4.06886547692112
+30,"Daily max","low mutation load","low-risk",60,2480,3.72166927693693
+31,"Daily max","high polygenic score","low-risk",56,2560,3.82241084673846
+35,"Daily max","low mutation load","low-risk",50,3080,4.12066187053947
+37,"Daily max","edge","low-risk",48,1360,3.34403896782221
+38,"Daily max","low polygenic score","high-risk",52,2320,3.79807874607893
+39,"Daily max","high mutation load","high-risk",47,600,2.54678205350609
+41,"Daily med","high mutation load","high-risk",59,2840,3.87402188724953
+45,"Daily med","high polygenic score","low-risk",57,3180,4.02158520793967
+46,"Daily med","low mutation load","low-risk",57,2580,3.81249341008111
+47,"Daily med","low mutation load","low-risk",57,2820,3.90144089609761
+49,"Daily med","low polygenic score","high-risk",59,1840,3.43998340669731
+53,"Daily med","edge","low-risk",50,2020,3.6988297849671
+54,"Daily med","high polygenic score","low-risk",56,1920,3.53472877428668
+56,"Daily med","high mutation load","high-risk",55,2640,3.87120101090789
+59,"Daily med","low polygenic score","high-risk",58,1280,3.09417234636724
+81,"-50% CA","high mutation load","high-risk",38,215,1.73305186840128
+83,"-50% CA","low polygenic score","high-risk",30,168,1.7227665977411
+84,"-50% CA","high polygenic score","low-risk",54,590,2.39113849033549
+87,"-50% CA","low mutation load","low-risk",40,385,2.26436388017385
+89,"-50% CA","high polygenic score","low-risk",41,216,1.66170634097986
+94,"-50% CA","edge","low-risk",38,130.666666666667,1.23506339139597
+96,"-50% CA","low polygenic score","high-risk",37,277.333333333333,2.01430223950887
+99,"-50% CA","high mutation load","high-risk",38,133.333333333333,1.25526609871348
+101,"Weekly min","low mutation load","low-risk",59,767,2.56494935746154
+102,"Weekly min","edge","low-risk",57,880,2.7368706396377
+103,"Weekly min","high mutation load","high-risk",55,690.666666666667,2.53032412947879
+109,"Weekly min","high polygenic score","low-risk",55,1260,3.13153381471305
+111,"Weekly min","low mutation load","low-risk",55,432.666666666667,2.06263442336346
+112,"Weekly min","high mutation load","high-risk",55,96,0.557015006235365
+115,"Weekly min","low polygenic score","high-risk",47,88.3333333333333,0.630969935608054
+117,"Weekly min","low polygenic score","high-risk",45,149.333333333333,1.19951845397655
+120,"Weekly min","high polygenic score","low-risk",55,740,2.59931700096574
+122,"Weekly max","low mutation load","low-risk",50,373.666666666667,2.01134112897591
+124,"Weekly max","edge","low-risk",57,1760,3.43001782019765
+125,"Weekly max","low polygenic score","high-risk",58,720,2.51880820146368
+126,"Weekly max","high polygenic score","low-risk",56,1080,2.95936462938312
+127,"Weekly max","high mutation load","high-risk",58,900,2.74195175277789
+130,"Weekly max","high polygenic score","low-risk",55,260,1.55334844578306
+135,"Weekly max","low mutation load","low-risk",57,700,2.50802906720885
+137,"Weekly max","high mutation load","high-risk",59,500,2.13707065451647
+140,"Weekly max","low polygenic score","high-risk",57,162,1.04454506739783
+204,"Natural CA","edge","low-risk",46,40,-0.139761942375159
+205,"Natural CA","low mutation load","low-risk",42,88,0.739667196194838
+211,"Natural CA","low polygenic score","high-risk",20,79.3333333333333,1.37792611144937
+212,"Natural CA","low polygenic score","high-risk",45,98,0.778304988900252
+214,"Natural CA","high mutation load","high-risk",44,21,-0.739667196194838
+218,"Natural CA","high mutation load","high-risk",42,93.3333333333333,0.798507696217771
+219,"Natural CA","high polygenic score","low-risk",53,58.6666666666667,0.101579792817921
+220,"Natural CA","low mutation load","low-risk",42,111,0.971860583028966
+222,"Monthly med","low mutation load","low-risk",53,220,1.42333563280024
+223,"Monthly med","low polygenic score","high-risk",53,106,0.693147180559945
+225,"Monthly med","high polygenic score","low-risk",57,354,1.82624564529922
+229,"Monthly med","high mutation load","high-risk",48,105,0.782759339249632
+232,"Monthly med","low polygenic score","high-risk",45,76,0.524070850516011
+234,"Monthly med","edge","low-risk",58,491.666666666667,2.13735796955939
+236,"Monthly med","high mutation load","high-risk",46,138.666666666667,1.10343157510406
+238,"Monthly med","high polygenic score","low-risk",55,232,1.43940418643384
+239,"Monthly med","low mutation load","low-risk",55,334.333333333333,1.80480531406135
+241,"Biweekly med","edge","low-risk",59,1080,2.90717887621255
+242,"Biweekly med","low mutation load","low-risk",59,440,2.00923728300659
+245,"Biweekly med","high polygenic score","low-risk",57,580,2.31997683570591
+248,"Biweekly med","high mutation load","high-risk",55,328.666666666667,1.78771088070206
+249,"Biweekly med","low mutation load","low-risk",57,1120,2.97803269645459
+250,"Biweekly med","high mutation load","high-risk",56,173.333333333333,1.12986483217221
+255,"Biweekly med","low polygenic score","high-risk",55,464,2.13255136699378
+256,"Biweekly med","high polygenic score","low-risk",56,560,2.30258509299405
+258,"Biweekly med","low polygenic score","high-risk",49,180,1.30113655277958
+262,"Biweekly med","low mutation load","low-risk",60,472,2.06263442336345
+266,"Biweekly med","high mutation load","high-risk",57,444.666666666667,2.05427366997291
+267,"Biweekly med","high mutation load","high-risk",56,646,2.44544781304745
+268,"Biweekly med","low mutation load","low-risk",55,880,2.77258872223978
+272,"Biweekly med","high polygenic score","low-risk",57,1000,2.86470401114759
+273,"Biweekly med","high polygenic score","low-risk",57,760,2.59026716544583
+275,"Biweekly med","edge","low-risk",58,320,1.70787798524735
+280,"Biweekly med","low polygenic score","high-risk",50,480,2.26176309847379
+281,"Weekly max","high polygenic score","low-risk",55,531,2.26742883600947
+282,"Weekly max","edge","low-risk",54,1140,3.04979949482427
+285,"Weekly max","low mutation load","low-risk",54,980,2.89856852510034
+287,"Weekly max","high mutation load","high-risk",54,110,0.711496319228142
+288,"Weekly max","low mutation load","low-risk",57,940,2.8028286074295
+289,"Weekly max","high polygenic score","low-risk",51,361,1.95705232560856
+290,"Weekly max","low polygenic score","high-risk",51,460,2.19940085675881
+293,"Weekly max","low polygenic score","high-risk",53,920,2.85408175649096
+294,"Weekly max","high mutation load","high-risk",59,920,2.74683622613737
+301,"Daily med","edge","low-risk",54,2420,3.80253877258646
+307,"Daily med","high polygenic score","low-risk",56,3460,4.12367217731662
+312,"Daily med","high polygenic score","low-risk",55,2720,3.90105397405757
+313,"Daily med","high mutation load","high-risk",57,1120,2.97803269645459
+315,"Daily med","high mutation load","high-risk",60,2640,3.78418963391826
+317,"Daily med","low mutation load","low-risk",55,3180,4.05730329054175
+318,"Daily med","low polygenic score","high-risk",55,3160,4.05099412134849
+319,"Daily med","low mutation load","low-risk",57,3080,3.98963360813307
+320,"Daily med","low polygenic score","high-risk",54,2440,3.81076927172297
+326,"Weekly min","high mutation load","high-risk",54,334.333333333333,1.82315445272955
+327,"Weekly min","high polygenic score","low-risk",56,480,2.14843441316679
+330,"Weekly min","low mutation load","low-risk",56,220,1.36827585561721
+333,"Weekly min","edge","low-risk",56,400,1.96611285637283
+334,"Weekly min","low mutation load","low-risk",52,452.333333333333,2.16317565258533
+336,"Weekly min","low polygenic score","high-risk",48,150,1.13943428318836
+338,"Weekly min","high mutation load","high-risk",58,400,1.93102153656156
+340,"Weekly min","high polygenic score","low-risk",56,391,1.94335586925022
+422,"Daily max","high polygenic score","low-risk",56,4240,4.32696685749085
+425,"Daily max","low mutation load","low-risk",51,2900,4.04064038325024
+429,"Daily max","high mutation load","high-risk",59,3820,4.1704682576949
+432,"Daily max","low mutation load","low-risk",56,3220,4.0517849478033
+436,"Daily max","low polygenic score","high-risk",52,2560,3.89651881889218
+439,"Daily max","low polygenic score","high-risk",58,2733.66666666667,3.85295607782188
+442,"Monthly med","high polygenic score","low-risk",54,49,-0.0971637484536477
+444,"Monthly med","high mutation load","high-risk",41,71.6666666666667,0.558453672755246
+446,"Monthly med","edge","low-risk",57,638,2.41528701551024
+447,"Monthly med","low mutation load","low-risk",57,773.333333333333,2.6076589081577
+453,"Monthly med","low polygenic score","high-risk",51,57.3333333333333,0.117056555421017
+454,"Monthly med","high mutation load","high-risk",37,19,-0.666478933477784
+455,"Monthly med","low polygenic score","high-risk",39,130.333333333333,1.20653362518761
+456,"Monthly med","low mutation load","low-risk",53,173.333333333333,1.18492460935524
+459,"Monthly med","high polygenic score","low-risk",53,225.333333333333,1.44728887382273
+483,"-50% CA","low polygenic score","high-risk",6,48,2.07944154167984
+485,"-50% CA","low polygenic score","high-risk",16,34,0.75377180237638
+486,"-50% CA","high mutation load","high-risk",24,66.6666666666667,1.02165124753198
+487,"-50% CA","low mutation load","low-risk",38,306,2.085998942226
+489,"-50% CA","high polygenic score","low-risk",55,160,1.06784063000136
+493,"-50% CA","high mutation load","high-risk",4,18,1.50407739677627
+495,"-50% CA","low mutation load","low-risk",22,58.6666666666667,0.980829253011727
+496,"-50% CA","edge","low-risk",37,214.666666666667,1.75816852479202
+503,"Natural CA","low polygenic score","high-risk",12,21.3333333333333,0.57536414490356
+510,"Natural CA","high mutation load","high-risk",6,24,1.38629436111989
+511,"Natural CA","edge","low-risk",36,45,0.22314355131421
+514,"Natural CA","high mutation load","high-risk",6,36,1.79175946922805
+515,"Natural CA","low mutation load","low-risk",33,337.333333333333,2.32456399971282
+516,"Natural CA","high polygenic score","low-risk",26,144,1.71171676155452
+517,"Natural CA","low polygenic score","high-risk",16,13,-0.207639364778244
+518,"Natural CA","high polygenic score","low-risk",28,73.3333333333333,0.962810747509047
+519,"Natural CA","low mutation load","low-risk",30,65.3333333333333,0.778304988900252

@@ -1,0 +1,246 @@
+"populations","accession_id","name","country","latitude","longitude","adaptation_score","mutation_load_coding_pN_pS"
+"High adaptation score","9512","IP-Vid-1","POR","38.22","-7.84",0.0164,0.828
+"High adaptation score","9507","IP-Coa-0","POR","38.45","-7.50",0.0234,0.831
+"High adaptation score","9510","IP-Rei-0","POR","38.75","-7.59",0.0325,0.822
+"High adaptation score","9544","IP-Gua-1","Spain","39.40","-5.33",0.0309,0.827
+"High adaptation score","7081","Co","POR","40.21","-8.43",0.00797,0.826
+"High adaptation score","9539","IP-Deh-1","Spain","40.29","-6.67",0.0212,0.823
+"High adaptation score","9855","IP-Lam-0","Spain","40.57","-3.89",0.0203,0.826
+"High adaptation score","9660","Sarno-1","Italy","40.84","14.57",0.0225,0.824
+"High adaptation score","9558","IP-Moc-11","Spain","41.57","-5.64",-0.00405,0.821
+"High adaptation score","9535","IP-Coc-1","Spain","42.31","3.19",0.0167,0.804
+"High adaptation score","9524","IP-Ber-0","Spain","42.52","-0.56",0.00855,0.832
+"High adaptation score","9571","IP-Pro-0","Spain","43.28","-6.01",0.0259,0.817
+"High adaptation score","9853","IP-Lac-0","Spain","43.33","-5.91",0.0196,0.832
+"High adaptation score","9933","VED-10","France","43.74","3.89",0.0535,0.848
+"High adaptation score","9779","Bai-10","GER","48.50","8.78",0.00485,0.839
+"High adaptation score","6008","Duk","Czech Republic","49.10","16.20",0.00357,0.827
+"High adaptation score","10020","Jl-2","Czech Republic","49.17","16.50",0.0299,0.832
+"High adaptation score","8236","HSm","Czech Republic","49.33","15.76",0.00084,0.834
+"High adaptation score","7062","Ca-0","GER","50.30","8.27",-0.00752,0.844
+"High adaptation score","9938","WAV-8","France","50.65","2.99",0.0278,0.84
+"High adaptation score","5349","UKSE06-639","UK","51.10","0.40",0.00112,0.85
+"High adaptation score","7117","El-0","GER","51.51","9.68",-0.00433,0.846
+"High adaptation score","9631","Lebja-1","Russia","51.65","80.79",0.0665,0.853
+"High adaptation score","9641","Rakit-2","Russia","51.90","80.06",0.0629,0.851
+"High adaptation score","7394","Wa-1","Poland","52.30","21.00",0.00336,0.825
+"High adaptation score","9610","Lesno-4","Russia","53.04","51.96",0.0595,0.848
+"High adaptation score","6097","T1070","Sweden","55.65","13.23",-0.0203,0.825
+"High adaptation score","7164","Hau-0","DEN","55.67","12.57",0.0268,0.838
+"High adaptation score","8387","St-0","Sweden","59.00","18.00",0.00283,0.824
+"High adaptation score","6177","TÄL 03","Sweden","62.63","17.69",0.0372,0.833
+"High adaptation score","6173","TÅD 05","Sweden","62.87","18.34",0.0209,0.843
+"High adaptation score","6217","TFÄ 07","Sweden","63.02","18.33",0.0207,0.835
+"High adaptation score","6218","TFÄ 08","Sweden","63.02","18.33",0.0131,0.84
+"High adaptation score; Edge","7063","Can-0","Spain","29.21","-13.48",0.0145,0.789
+"High adaptation score; Edge","9830","IP-Bus-0","Spain","36.97","-3.28",0.0111,0.809
+"High adaptation score; Edge","6963","Sorbo","Tajikistan","38.35","68.48",0.0569,0.841
+"High adaptation score; Edge","6929","Kondara","Tajikistan","38.48","68.49",0.0275,0.854
+"High adaptation score; Edge","9656","Marti-1","Italy","40.64","17.31",0.0205,0.819
+"High adaptation score; Edge","9699","Kolar-1","BUL","41.37","23.14",0.0414,0.834
+"High adaptation score; Edge","765","Sus-1","Kyrgyzstan","42.18","73.40",0.081,0.841
+"High adaptation score; Edge","766","Dja-1","Kyrgyzstan","42.58","73.63",0.0973,0.851
+"High adaptation score; Edge","768","Zal-1","Kyrgyzstan","42.80","76.35",0.0702,0.854
+"High adaptation score; Edge","9629","K-oze-1","Russia","51.35","82.18",0.0402,0.86
+"High adaptation score; Edge","9637","Noveg-2","Russia","51.77","80.85",0.0613,0.845
+"High adaptation score; Edge","6938","Ms-0","Russia","55.75","37.63",0.0397,0.829
+"High adaptation score; High mutation load","7372","Tscha-1","Austria","47.07","9.90",0.000481,0.832
+"High adaptation score; High mutation load","8240","Kulturen-1","Sweden","55.70","13.20",0.0151,0.826
+"High adaptation score; High mutation load","6107","T470","Sweden","55.79","13.12",0.00907,0.817
+"High adaptation score; High mutation load","9394","Hag-2","Sweden","56.58","16.41",0.00394,0.825
+"High adaptation score; High mutation load; Edge","772","Neo-6","Tajikistan","37.35","72.47",0.0979,0.853
+"High adaptation score; High mutation load; Edge","9657","Melic-1","Italy","38.45","16.04",0.0303,0.824
+"High adaptation score; Low mutation load","9545","IP-Her-12","Spain","39.40","-5.78",0.0204,0.783
+"High adaptation score; Low mutation load","9555","IP-Mar-1","Spain","39.58","-3.93",0.0296,0.782
+"High adaptation score; Low mutation load","9832","IP-Cat-0","Spain","40.54","-3.69",0.0169,0.784
+"High adaptation score; Low mutation load","9549","IP-Hum-2","Spain","42.23","-3.69",0.00497,0.777
+"High adaptation score; Low mutation load","403","Zdarec3","Czech Republic","49.37","16.27",0.00864,0.83
+"High adaptation score; Low mutation load","7250","Me-0","GER","51.92","10.11",0.0129,0.846
+"Low adaptation score","9508","IP-Mos-1","POR","40.04","-7.11",0.00101,0.804
+"Low adaptation score","9881","IP-Pie-0","Spain","40.46","-5.32",-0.00719,0.811
+"Low adaptation score","9576","IP-Rev-0","Spain","40.86","-4.11",-0.00862,0.821
+"Low adaptation score","9840","IP-Dar-0","Spain","41.13","-1.43",-0.00508,0.819
+"Low adaptation score","9885","IP-Prd-0","Spain","41.14","-3.68",-0.00647,0.824
+"Low adaptation score","9898","IP-Som-0","Spain","41.14","-3.58",-0.00667,0.825
+"Low adaptation score","9719","Koren-1","BUL","41.83","25.69",0.00103,0.82
+"Low adaptation score","9519","IP-Ang-0","Spain","41.94","2.64",-0.00402,0.83
+"Low adaptation score","9901","IP-Urd-1","Spain","42.27","-2.98",-0.0062,0.825
+"Low adaptation score","9846","IP-Ezc-2","Spain","42.31","-3.02",-0.00807,0.836
+"Low adaptation score","9903","IP-Val-0","Spain","42.31","-3.10",-0.00726,0.827
+"Low adaptation score","9577","IP-Ria-0","Spain","42.34","2.17",-0.00361,0.815
+"Low adaptation score","9826","IP-Bor-0","Spain","42.49","-6.71",-0.00571,0.811
+"Low adaptation score","9892","IP-Sam-0","Spain","42.68","-6.96",-0.00711,0.826
+"Low adaptation score","9599","IP-Vin-0","Spain","42.80","-5.77",-0.00536,0.833
+"Low adaptation score","9890","IP-Rib-1","Spain","43.16","-5.07",-0.00733,0.818
+"Low adaptation score","9644","Zupan-1","CRO","45.07","18.72",-0.00103,0.815
+"Low adaptation score","7003","Bs-1","SUI","47.50","7.50",-0.00689,0.841
+"Low adaptation score","9804","Obe1-15","GER","48.45","8.87",-0.00562,0.828
+"Low adaptation score","9782","Lu3-30","GER","48.53","9.09",-0.00558,0.827
+"Low adaptation score","8244","PHW-34","France","48.61","2.31",-0.00712,0.828
+"Low adaptation score","9925","RUM-20","France","48.91","4.52",-0.00511,0.826
+"Low adaptation score","8312","Is-0","GER","50.50","7.50",-0.00658,0.828
+"Low adaptation score","7337","Si-0","GER","50.87","8.02",-0.00592,0.827
+"Low adaptation score","7255","Mh-0","Poland","50.95","20.50",-0.00803,0.845
+"Low adaptation score","7106","Dr-0","GER","51.05","13.73",-0.004,0.829
+"Low adaptation score","9635","Nosov-1","Russia","51.87","80.60",0.0226,0.853
+"Low adaptation score","5811","UKID107","UK","52.90","-3.10",-0.00611,0.838
+"Low adaptation score","7026","Boot-1","UK","54.40","-3.27",-0.00365,0.839
+"Low adaptation score","9399","Hamm-1","Sweden","55.42","13.99",-0.0162,0.829
+"Low adaptation score","9481","Yst-1","Sweden","55.42","13.85",-0.0168,0.832
+"Low adaptation score","6098","T1080","Sweden","55.66","13.22",-0.0139,0.833
+"Low adaptation score","6099","T1090","Sweden","55.66","13.24",-0.0128,0.833
+"Low adaptation score","6202","TDr-17","Sweden","55.77","14.12",-0.0146,0.834
+"Low adaptation score","6112","T540","Sweden","55.80","13.10",-0.0187,0.829
+"Low adaptation score","6133","T800","Sweden","55.84","13.29",-0.0205,0.835
+"Low adaptation score","6131","T780","Sweden","55.84","13.32",-0.0222,0.841
+"Low adaptation score","6125","T710","Sweden","55.84","13.31",-0.0173,0.844
+"Low adaptation score","6126","T720","Sweden","55.84","13.30",-0.0181,0.834
+"Low adaptation score","6137","T850","Sweden","55.94","13.56",-0.0194,0.837
+"Low adaptation score","6142","T900","Sweden","55.94","13.56",-0.018,0.849
+"Low adaptation score","9421","Lan 1","Sweden","55.97","14.40",-0.0164,0.834
+"Low adaptation score","9408","Kal 1","Sweden","56.05","13.95",-0.0156,0.826
+"Low adaptation score","8242","Lillö-1","Sweden","56.15","15.79",-0.0133,0.825
+"Low adaptation score","5741","For-2","UK","56.60","-4.10",-0.00866,0.838
+"Low adaptation score; Edge","9511","IP-Vav-0","POR","38.53","-8.02",0.00284,0.827
+"Low adaptation score; Edge","9766","Westkar-4","Kyrgyzstan","42.26","74.16",0.0228,0.841
+"Low adaptation score; High mutation load","9769","HE-1","GER","48.55","8.99",-0.00734,0.841
+"Low adaptation score; High mutation load","6085","Sparta-1","Sweden","55.71","13.21",-0.0197,0.819
+"Low adaptation score; High mutation load","6201","TDr-16","Sweden","55.77","14.12",-0.0163,0.828
+"Low adaptation score; Low mutation load","9530","IP-Car-1","Spain","38.25","-4.32",0.00517,0.808
+"Low adaptation score; Low mutation load","9882","IP-Pil-0","Spain","40.46","-4.26",-0.00189,0.825
+"Low adaptation score; Low mutation load","9941","Fei-0","POR","40.92","-8.54",-0.00369,0.827
+"Low adaptation score; Low mutation load","9866","IP-Mdd-0","Spain","41.89","-2.79",-0.00583,0.819
+"Low adaptation score; Low mutation load","9875","IP-Ovi-1","Spain","43.38","-5.87",-0.00151,0.835
+"Low adaptation score; Low mutation load","7218","Le-0","NED","52.16","4.49",-0.00385,0.84
+"Low adaptation score; Low mutation load","7013","Bd-0","GER","52.46","13.29",-0.00702,0.831
+"Low adaptation score; Low mutation load","5577","UKNW06-403","UK","54.70","-3.40",-0.00165,0.834
+"Low adaptation score; Low mutation load","6092","T1020","Sweden","55.65","13.22",-0.0129,0.806
+"Low mutation load","9837","IP-Con-0","Spain","37.94","-5.60",0.0241,0.775
+"Low mutation load","9831","IP-Cas-0","Spain","38.54","-3.39",0.00937,0.811
+"Low mutation load","9513","IP-Adc-5","Spain","38.77","-4.07",0.00809,0.814
+"Low mutation load","9554","IP-Lso-0","Spain","38.86","-3.16",0.0233,0.783
+"Low mutation load","9509","IP-Reg-0","POR","39.29","-7.40",0.0262,0.811
+"Low mutation load","9600","IP-Vis-0","Spain","39.85","-6.04",0.0215,0.768
+"Low mutation load","9848","IP-Glo-1","Spain","40.11","-5.77",0.00174,0.823
+"Low mutation load","9825","IP-Boa-0","Spain","40.40","-3.88",0.0136,0.833
+"Low mutation load","9887","IP-Pun-0","Spain","40.40","-4.77",0.00857,0.772
+"Low mutation load","9564","IP-Nog-17","Spain","40.45","-1.60",-0.00198,0.827
+"Low mutation load","9843","IP-Elp-0","Spain","40.53","-3.92",0.000769,0.837
+"Low mutation load","9871","IP-Nac-0","Spain","40.75","-3.99",0.00807,0.77
+"Low mutation load","9905","IP-Ven-0","Spain","40.76","-4.01",0.0104,0.758
+"Low mutation load","9542","IP-Fun-0","Spain","40.79","-4.05",0.00926,0.775
+"Low mutation load","9888","IP-Pva-1","Spain","40.93","-3.31",0.00557,0.823
+"Low mutation load","9528","IP-Cal-0","Spain","40.94","-1.37",0.0132,0.795
+"Low mutation load","9836","IP-Cod-0","Spain","41.25","-1.32",-0.00249,0.812
+"Low mutation load","9876","IP-Pad-0","Spain","41.34","0.99",0.00129,0.816
+"Low mutation load","9718","Smolj-1","BUL","41.55","24.75",0.00756,0.824
+"Low mutation load","9598","IP-Vim-0","Spain","41.88","-6.51",0.00931,0.777
+"Low mutation load","9870","IP-Moz-0","Spain","41.91","0.17",0.00286,0.816
+"Low mutation load","2317","Ste-40","US","42.03","-86.51",0.00106,0.842
+"Low mutation load","9883","IP-Piq-0","Spain","42.10","-2.56",-0.00262,0.822
+"Low mutation load","9578","IP-Sac-0","Spain","42.13","-6.70",0.00619,0.814
+"Low mutation load","9880","IP-Pib-1","Spain","42.72","-3.44",0.00362,0.815
+"Low mutation load","9850","IP-Hec-0","Spain","42.86","-0.70",0.0049,0.82
+"Low mutation load","9847","IP-Fel-2","Spain","43.31","-5.70",0.0066,0.823
+"Low mutation load","9823","IP-Bae-0","Spain","43.34","-5.84",0.00456,0.826
+"Low mutation load","159","MAR2-3","France","47.35","3.93",-0.00156,0.832
+"Low mutation load","7133","Fr-2","GER","50.11","8.68",0.000627,0.838
+"Low mutation load","5779","UKID74","UK","51.00","-3.10",0.000701,0.827
+"Low mutation load","9642","Rakit-3","Russia","51.84","80.06",0.033,0.846
+"Low mutation load","7268","Np-0","GER","52.70","10.98",0.00613,0.828
+"Low mutation load","5768","UKID63","UK","54.10","-1.50",-0.00238,0.831
+"Low mutation load","5772","Set-1","UK","54.10","-2.30",-0.00265,0.849
+"Low mutation load","8231","Brö1-6","Sweden","56.30","16.00",0.00457,0.81
+"Low mutation load","5800","UKID96","UK","57.40","-5.50",0.00556,0.85
+"Low mutation load; Edge","9869","IP-Moj-0","Spain","36.76","-5.28",0.0182,0.778
+"Low mutation load; Edge","9543","IP-Gra-0","Spain","36.77","-5.39",0.0187,0.787
+"Low mutation load; Edge","9944","Don-0","Spain","36.83","-6.36",0.0185,0.757
+"Low mutation load; Edge","9725","Epidauros-1","Greece","37.60","23.08",0.0147,0.816
+"Low mutation load; Edge","9879","IP-Per-0","Spain","37.60","-1.12",0.017,0.775
+"Low mutation load; Edge","9762","Etna-2","Italy","37.69","14.98",0.0074,0.741
+"Low mutation load; Edge","9716","Leska-1-44","BUL","41.54","24.98",0.00599,0.803
+"Low mutation load; Edge","9121","Bak-5","Georgia","41.79","43.48",0.00464,0.789
+"High mutation load","801","KYC-33","US","37.92","-84.46",0.00559,0.837
+"High mutation load","9659","Pigna-1","Italy","41.18","14.18",0.00738,0.817
+"High mutation load","9697","Dolen-1","BUL","41.62","23.94",0.00348,0.827
+"High mutation load","9722","Groch-1","BUL","41.71","24.41",0.00604,0.813
+"High mutation load","9714","Grivo-1","BUL","41.84","25.75",0.00481,0.797
+"High mutation load","1954","MNF-Jac-12","US","43.52","-86.17",0.00163,0.834
+"High mutation load","9701","Ivano-1","BUL","43.70","25.91",0.00743,0.81
+"High mutation load","9747","Zabar-1","Serbia","44.38","21.22",0.00731,0.827
+"High mutation load","6897","Ag-0","France","45.00","1.30",0.00329,0.824
+"High mutation load","9789","Obh-13","GER","48.39","8.96",0.000867,0.839
+"High mutation load","9775","Berg-1","GER","48.41","8.79",-0.00277,0.834
+"High mutation load","9777","Gn-1","GER","48.57","9.17",-0.00277,0.836
+"High mutation load","9791","Haes-1","GER","48.60","9.20",0.000518,0.845
+"High mutation load","7203","Krot-0","GER","49.63","11.57",0.00648,0.833
+"High mutation load","7036","Bu-0","GER","50.50","9.50",-0.00918,0.855
+"High mutation load","7209","La-0","Poland","52.73","15.23",0.0193,0.826
+"High mutation load","7186","Kn-0","Lithuania","54.90","23.89",0.0115,0.821
+"High mutation load","6094","T1040","Sweden","55.65","13.21",-0.00629,0.841
+"High mutation load","6090","T1000","Sweden","55.65","13.22",-0.0182,0.821
+"High mutation load","9380","FlyA 3","Sweden","55.75","13.37",-0.0156,0.844
+"High mutation load","6188","TDr-1","Sweden","55.77","14.14",-0.00436,0.848
+"High mutation load","6189","TDr-2","Sweden","55.77","14.14",-0.00663,0.841
+"High mutation load","6192","TDr-5","Sweden","55.77","14.14",-0.00542,0.852
+"High mutation load","6193","TDr-7","Sweden","55.77","14.13",-0.00806,0.836
+"High mutation load","6194","TDr-8","Sweden","55.77","14.13",-0.0113,0.831
+"High mutation load","6198","TDr-13","Sweden","55.77","14.13",-0.00599,0.835
+"High mutation load","6203","TDr-18","Sweden","55.77","14.12",0.00431,0.848
+"High mutation load","6109","T510","Sweden","55.79","13.12",-0.0135,0.833
+"High mutation load","6105","T450","Sweden","55.80","13.12",-0.00731,0.866
+"High mutation load","6108","T480","Sweden","55.80","13.12",-0.0109,0.84
+"High mutation load","6111","T530","Sweden","55.80","13.12",-0.0129,0.826
+"High mutation load","6115","T580","Sweden","55.80","13.14",-0.00174,0.845
+"High mutation load","6114","T570","Sweden","55.81","13.13",-0.0118,0.825
+"High mutation load","6134","T810","Sweden","55.84","13.29",-0.00201,0.833
+"High mutation load","6132","T790","Sweden","55.84","13.32",-0.0216,0.839
+"High mutation load","6149","T970","Sweden","55.93","13.55",-0.00523,0.849
+"High mutation load","6148","T960","Sweden","55.93","13.55",-0.0128,0.845
+"High mutation load","8234","Gul1-2","Sweden","56.46","15.81",-0.00588,0.853
+"High mutation load","9343","Dju-1","Sweden","57.31","18.15",0.0051,0.824
+"High mutation load","9339","Böt 1","Sweden","57.71","15.07",-0.00825,0.847
+"High mutation load","9416","Kru-3","Sweden","57.72","18.38",-0.000315,0.831
+"High mutation load","6025","Gro-3","Sweden","62.64","17.73",0.0139,0.835
+"High mutation load","8227","THÖ 03","Sweden","62.80","17.91",0.0053,0.844
+"High mutation load","9332","Bar 1","Sweden","62.87","18.38",0.0208,0.878
+"High mutation load","9336","Bön 1","Sweden","62.88","18.45",0.00417,0.829
+"High mutation load","9427","Näs 2","Sweden","62.88","18.41",0.0231,0.832
+"High mutation load","9363","EdJ 2","Sweden","62.91","18.40",0.0142,0.856
+"High mutation load","1552","Sku-30","Sweden","63.08","18.37",0.00583,0.848
+"High mutation load; Edge","9529","IP-Cap-1","Spain","36.97","-3.36",0.00615,0.829
+"High mutation load; Edge","9125","Geg-14","Armenia","40.14","44.82",0.0382,0.835
+"High mutation load; Edge","6122","T670","Sweden","55.84","13.31",-0.0109,0.85
+"Edge","6911","Cvi-0","Cape Verde","15.11","-23.62",0.011,0.76
+"Edge","9761","Bik-1","Lebanon","33.92","35.70",0.0336,0.828
+"Edge","9764","Qar-8a","Lebanon","34.10","35.84",0.0156,0.74
+"Edge","9522","IP-Bea-0","Spain","36.52","-5.27",0.0211,0.834
+"Edge","9726","Faneronemi-3","Greece","37.07","22.04",0.00725,0.812
+"Edge","9583","IP-Sne-0","Spain","37.09","-3.38",0.0137,0.775
+"Edge","9900","IP-Tri-0","Spain","37.38","-6.01",0.0125,0.823
+"Edge","9759","Anz-0","Iran","37.47","49.47",0.00773,0.8
+"Edge","9653","Giffo-1","Italy","38.44","16.13",0.0128,0.82
+"Edge","10014","Xan-1","Azerbaijan","38.65","48.80",0.00659,0.789
+"Edge","9649","Bivio-1","Italy","39.13","16.17",0.00476,0.822
+"Edge","9661","Cimin-1","Italy","39.58","16.21",0.0145,0.823
+"Edge","9518","IP-Alm-0","Spain","39.88","-0.36",0.00504,0.8
+"Edge","9906","IP-Mah-6","Spain","40.00","4.25",0.00996,0.819
+"Edge","9647","Basen-1","Italy","40.37","16.77",0.00772,0.826
+"Edge","9723","Slavi-2","BUL","41.42","23.67",0.00717,0.824
+"Edge","9115","Lag2-10","Georgia","41.83","46.28",0.00487,0.808
+"Edge","763","Kar-1","Kyrgyzstan","42.30","74.37",0.0457,0.843
+"Edge","9744","Iasi-1","Romania","47.16","27.59",0.0123,0.805
+"Edge","9758","Altai-5","China","47.75","88.40",0.0395,0.826
+"Edge","7323","Rubezhnoe-1","Ukraine","49.00","38.28",0.0274,0.828
+"Edge","9625","Kolyv-2","Russia","51.31","82.59",0.0529,0.851
+"Edge","9609","Adam-1","Russia","51.41","59.98",0.0279,0.833
+"Edge","9632","Lebja-2","Russia","51.67","80.82",0.0487,0.847
+"Edge","9619","Basta-1","Russia","51.84","79.48",0.0368,0.848
+"Edge","9640","Rakit-1","Russia","51.87","80.06",0.0526,0.853
+"Edge","9643","Sever-1","Russia","52.10","79.31",0.0372,0.852
+"Edge","9622","Bijisk-4","Russia","52.52","85.27",0.0151,0.822
+"Edge","9615","Parti-1","Russia","52.99","52.16",0.0487,0.842
+"Edge","9611","Lesno-1","Russia","53.04","51.90",0.0474,0.85
+"Edge","9612","Lesno-2","Russia","53.04","51.94",0.0267,0.848
+"Edge","9616","Krazo-1","Russia","53.06","51.96",0.0454,0.835
+"Edge","9634","Masl-1","Russia","54.13","81.31",0.0451,0.844

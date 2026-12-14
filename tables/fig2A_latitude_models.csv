@@ -1,0 +1,4 @@
+"variable","n","pearson_r","pearson_P","slope_per_degree","slope_with_PCs","P_slope_with_PCs","R2_latitude_only","R2_PCs_model","P_quadratic","P_quadratic_with_PCs"
+"pgsnormalized",245,-0.328,1.5e-07,-0.0144,-0.0133,0.00015,0.108,0.528,0.97,0.2
+"polygenicscore_continuous",245,-0.212,0.00083,-0.000552,-0.000632,0.00033,0.045,0.662,0.94,0.1
+"mutation_load",245,0.577,3.9e-23,0.00159,0.00119,2.2e-10,0.333,0.677,0.0026,0.79

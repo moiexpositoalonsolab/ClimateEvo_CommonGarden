@@ -1,0 +1,13 @@
+"month","pct_growing","pct_too_cold","pct_too_dry","garden_growing"
+"Jan",24.9,74.7,0.408,TRUE
+"Feb",30.2,69,0.816,TRUE
+"Mar",50.6,48.6,0.816,TRUE
+"Apr",86.9,11.4,1.63,TRUE
+"May",94.7,0.408,4.9,FALSE
+"Jun",73.9,0.408,25.7,FALSE
+"Jul",64.5,0,35.5,FALSE
+"Aug",61.6,0,38.4,FALSE
+"Sep",78.4,0.408,21.2,FALSE
+"Oct",87.8,10.6,1.63,FALSE
+"Nov",65.3,33.9,0.816,TRUE
+"Dec",31.4,67.8,0.816,TRUE

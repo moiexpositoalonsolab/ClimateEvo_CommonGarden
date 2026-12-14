@@ -1,0 +1,29 @@
+PLINK v1.90p 64-bit (6 Sep 2023)
+Options in effect:
+  --allow-no-sex
+  --bed ../../data-external/515g.bed
+  --bim ../../data-external/515g.bim
+  --fam 515g_nohdr.fam
+  --freq counts
+  --keep high_polygenic_score.keep
+  --out high_polygenic_score
+
+Hostname: visitor-10-59-205-7.wifi.berkeley.edu
+Working directory: /Users/moisesexpositoalonso/climateevo_popgen_revision/results/check515g
+Start time: Fri Nov 20 15:26:51 2026
+
+Random number seed: 1795217211
+32768 MB RAM detected; reserving 16384 MB for main workspace.
+1353386 variants loaded from .bim file.
+515 people (0 males, 0 females, 515 ambiguous) loaded from .fam.
+Ambiguous sex IDs written to high_polygenic_score.nosex .
+515 phenotype values loaded from .fam.
+--keep: 57 people remaining.
+Using 1 thread (no multithreaded calculations invoked).
+Before main variant filters, 57 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Total genotyping rate in remaining samples is exactly 1.
+--freq counts: Allele frequencies (founders only) written to
+high_polygenic_score.frq.counts .
+
+End time: Fri Nov 20 15:26:52 2026

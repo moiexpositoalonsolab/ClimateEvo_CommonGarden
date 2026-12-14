@@ -1,0 +1,22 @@
+"measure_1","measure_2","pearson_r","pearson_P","spearman_rho","spearman_P"
+"pN/pS coding (used)","pN/pS all variants (previous)",0.768,6.9e-49,0.878,1.4e-79
+"pN/pS coding (used)","Missense pN/pS",0.986,8.2e-192,0.973,4.3e-156
+"pN/pS coding (used)","Site-std. dN/dS",0.988,6.2e-201,0.976,2.8e-163
+"pN/pS coding (used)","A. lyrata pN/pS",0.784,3.3e-52,0.708,1.5e-38
+"pN/pS coding (used)","SIFT-deleterious N/S",0.592,1.3e-24,0.442,3.7e-13
+"pN/pS coding (used)","LoF genes per 1k syn.",0.686,1.9e-35,0.487,5.6e-16
+"pN/pS all variants (previous)","Missense pN/pS",0.687,1.6e-35,0.804,9.8e-57
+"pN/pS all variants (previous)","Site-std. dN/dS",0.697,6.3e-37,0.816,1.1e-59
+"pN/pS all variants (previous)","A. lyrata pN/pS",0.566,3.9e-22,0.693,1.9e-36
+"pN/pS all variants (previous)","SIFT-deleterious N/S",0.65,9e-31,0.585,6.5e-24
+"pN/pS all variants (previous)","LoF genes per 1k syn.",0.529,4.7e-19,0.48,1.5e-15
+"Missense pN/pS","Site-std. dN/dS",1,0,0.998,1.6e-306
+"Missense pN/pS","A. lyrata pN/pS",0.771,1.6e-49,0.669,3.5e-33
+"Missense pN/pS","SIFT-deleterious N/S",0.56,1.3e-21,0.369,2.6e-09
+"Missense pN/pS","LoF genes per 1k syn.",0.694,1.8e-36,0.474,4e-15
+"Site-std. dN/dS","A. lyrata pN/pS",0.775,2.2e-50,0.676,3.9e-34
+"Site-std. dN/dS","SIFT-deleterious N/S",0.566,4e-22,0.377,1.1e-09
+"Site-std. dN/dS","LoF genes per 1k syn.",0.696,7.2e-37,0.477,2.4e-15
+"A. lyrata pN/pS","SIFT-deleterious N/S",0.494,1.8e-16,0.431,1.6e-12
+"A. lyrata pN/pS","LoF genes per 1k syn.",0.575,6.3e-23,0.444,2.8e-13
+"SIFT-deleterious N/S","LoF genes per 1k syn.",0.79,1.7e-53,0.647,2e-30

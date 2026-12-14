@@ -1,0 +1,8 @@
+"measure","trmts_highload_worse_lowscore","trmts_highload_worse_highscore","sig_neg_slope_lowscore","sig_neg_slope_highscore","mean_cost_lowscore_pts","mean_cost_highscore_pts"
+"A. lyrata pN/pS",8,11,1,4,0.138,-4.64
+"LoF genes per 1k syn.",9,9,1,0,-2.82,-0.382
+"Missense pN/pS",7,10,1,0,-0.905,-2.41
+"SIFT-deleterious N/S",12,10,4,0,-4.92,-0.825
+"Site-std. dN/dS",7,10,1,0,-0.912,-2.41
+"pN/pS all variants (previous)",12,10,1,2,-3.83,-3.16
+"pN/pS coding (used)",10,10,2,1,-1.13,-2.4

@@ -1,0 +1,3 @@
+"comparison","log_odds","se","odds_ratio","P"
+"edge vs high polygenic score",-0.288,0.212,0.75,0.18
+"edge vs low polygenic score",1.09,0.228,2.96,1.1e-05

@@ -1,0 +1,113 @@
+"trmt","response","estimate","P","R2","predictor","predictor_name","P_BH"
+"-50% CA","survival",0.555,3.5e-09,0.125,"bio1","Mean annual temperature",2.5e-08
+"-50% CA","siliques",0.514,9.3e-14,0.205,"bio1","Mean annual temperature",6.5e-13
+"Natural CA","survival",0.652,6e-12,0.17,"bio1","Mean annual temperature",8.4e-11
+"Natural CA","siliques",0.527,2e-11,0.187,"bio1","Mean annual temperature",5.5e-11
+"Monthly min","survival",0.417,0.003,0.0395,"bio1","Mean annual temperature",0.007
+"Monthly min","siliques",0.382,9.8e-13,0.185,"bio1","Mean annual temperature",3.4e-12
+"Monthly med","survival",0.438,0.00042,0.0534,"bio1","Mean annual temperature",0.0012
+"Monthly med","siliques",0.445,5.3e-15,0.229,"bio1","Mean annual temperature",7.5e-14
+"Monthly max","survival",0.401,0.00042,0.0507,"bio1","Mean annual temperature",0.0012
+"Monthly max","siliques",0.444,1.7e-13,0.211,"bio1","Mean annual temperature",8e-13
+"Biweekly min","survival",0.472,0.00026,0.068,"bio1","Mean annual temperature",0.0012
+"Biweekly min","siliques",0.218,1.6e-07,0.103,"bio1","Mean annual temperature",3.8e-07
+"Biweekly med","survival",0.301,0.072,0.0203,"bio1","Mean annual temperature",0.1
+"Biweekly med","siliques",0.178,5.6e-06,0.081,"bio1","Mean annual temperature",1.1e-05
+"Biweekly max","survival",0.335,0.013,0.0312,"bio1","Mean annual temperature",0.026
+"Biweekly max","siliques",0.0857,0.044,0.0171,"bio1","Mean annual temperature",0.056
+"Weekly min","survival",0.174,0.26,0.00698,"bio1","Mean annual temperature",0.28
+"Weekly min","siliques",0.201,4.6e-05,0.0619,"bio1","Mean annual temperature",8e-05
+"Weekly med","survival",0.276,0.043,0.0213,"bio1","Mean annual temperature",0.075
+"Weekly med","siliques",-0.0175,0.52,0.0017,"bio1","Mean annual temperature",0.52
+"Weekly max","survival",0.267,0.054,0.0193,"bio1","Mean annual temperature",0.084
+"Weekly max","siliques",0.0312,0.38,0.0031,"bio1","Mean annual temperature",0.41
+"Daily min","survival",0.159,0.16,0.0085,"bio1","Mean annual temperature",0.19
+"Daily min","siliques",0.063,0.081,0.0116,"bio1","Mean annual temperature",0.095
+"Daily med","survival",0.278,0.082,0.0188,"bio1","Mean annual temperature",0.1
+"Daily med","siliques",0.0974,0.00053,0.0458,"bio1","Mean annual temperature",0.00082
+"Daily max","survival",0.109,0.48,0.00297,"bio1","Mean annual temperature",0.48
+"Daily max","siliques",0.097,0.0042,0.0315,"bio1","Mean annual temperature",0.0059
+"-50% CA","survival",-0.0713,0.41,0.00223,"bio12","Annual precipitation",0.87
+"-50% CA","siliques",0.0317,0.66,0.000785,"bio12","Annual precipitation",0.71
+"Natural CA","survival",-0.0376,0.66,0.000641,"bio12","Annual precipitation",0.87
+"Natural CA","siliques",0.0505,0.53,0.00177,"bio12","Annual precipitation",0.71
+"Monthly min","survival",-0.106,0.44,0.00264,"bio12","Annual precipitation",0.87
+"Monthly min","siliques",0.104,0.044,0.0145,"bio12","Annual precipitation",0.1
+"Monthly med","survival",-0.12,0.33,0.00416,"bio12","Annual precipitation",0.87
+"Monthly med","siliques",0.0267,0.65,0.000825,"bio12","Annual precipitation",0.71
+"Monthly max","survival",-0.0125,0.91,4.86e-05,"bio12","Annual precipitation",0.91
+"Monthly max","siliques",0.03,0.63,0.000969,"bio12","Annual precipitation",0.71
+"Biweekly min","survival",0.088,0.5,0.00218,"bio12","Annual precipitation",0.87
+"Biweekly min","siliques",0.0938,0.02,0.02,"bio12","Annual precipitation",0.086
+"Biweekly med","survival",-0.0811,0.63,0.00145,"bio12","Annual precipitation",0.87
+"Biweekly med","siliques",0.0563,0.14,0.00812,"bio12","Annual precipitation",0.29
+"Biweekly max","survival",-0.0868,0.52,0.00212,"bio12","Annual precipitation",0.87
+"Biweekly max","siliques",0.0257,0.54,0.00152,"bio12","Annual precipitation",0.71
+"Weekly min","survival",-0.0388,0.81,0.00034,"bio12","Annual precipitation",0.87
+"Weekly min","siliques",-0.00552,0.91,4.56e-05,"bio12","Annual precipitation",0.91
+"Weekly med","survival",0.0349,0.81,0.000319,"bio12","Annual precipitation",0.87
+"Weekly med","siliques",0.0798,0.0026,0.036,"bio12","Annual precipitation",0.036
+"Weekly max","survival",0.0568,0.7,0.000809,"bio12","Annual precipitation",0.87
+"Weekly max","siliques",0.0893,0.0096,0.026,"bio12","Annual precipitation",0.067
+"Daily min","survival",0.114,0.36,0.00387,"bio12","Annual precipitation",0.87
+"Daily min","siliques",0.0337,0.35,0.00322,"bio12","Annual precipitation",0.62
+"Daily med","survival",0.139,0.43,0.00415,"bio12","Annual precipitation",0.87
+"Daily med","siliques",0.0622,0.025,0.0189,"bio12","Annual precipitation",0.086
+"Daily max","survival",0.356,0.042,0.0257,"bio12","Annual precipitation",0.59
+"Daily max","siliques",0.0673,0.042,0.0154,"bio12","Annual precipitation",0.1
+"-50% CA","survival",0.762,2.5e-10,0.167,"bio15","Precipitation seasonality",1.8e-09
+"-50% CA","siliques",0.316,3.8e-10,0.115,"bio15","Precipitation seasonality",1.3e-09
+"Natural CA","survival",0.902,8.5e-14,0.228,"bio15","Precipitation seasonality",1.2e-12
+"Natural CA","siliques",0.322,2e-08,0.106,"bio15","Precipitation seasonality",4.7e-08
+"Monthly min","survival",1.64,1.9e-07,0.181,"bio15","Precipitation seasonality",5.4e-07
+"Monthly min","siliques",0.307,1e-15,0.175,"bio15","Precipitation seasonality",1.4e-14
+"Monthly med","survival",1.55,5.9e-09,0.21,"bio15","Precipitation seasonality",2.8e-08
+"Monthly med","siliques",0.312,1.6e-14,0.166,"bio15","Precipitation seasonality",1.1e-13
+"Monthly max","survival",1.09,7.4e-08,0.157,"bio15","Precipitation seasonality",2.6e-07
+"Monthly max","siliques",0.298,1.7e-11,0.137,"bio15","Precipitation seasonality",8e-11
+"Biweekly min","survival",0.515,0.0066,0.0464,"bio15","Precipitation seasonality",0.01
+"Biweekly min","siliques",0.133,0.00055,0.0423,"bio15","Precipitation seasonality",0.00083
+"Biweekly med","survival",1.54,2.4e-05,0.153,"bio15","Precipitation seasonality",5.7e-05
+"Biweekly med","siliques",0.177,1.8e-07,0.093,"bio15","Precipitation seasonality",3.7e-07
+"Biweekly max","survival",0.362,0.046,0.0234,"bio15","Precipitation seasonality",0.058
+"Biweekly max","siliques",-0.00355,0.94,2.64e-05,"bio15","Precipitation seasonality",0.94
+"Weekly min","survival",0.897,0.0013,0.0808,"bio15","Precipitation seasonality",0.0023
+"Weekly min","siliques",0.24,6.8e-10,0.114,"bio15","Precipitation seasonality",1.9e-09
+"Weekly med","survival",0.429,0.025,0.0308,"bio15","Precipitation seasonality",0.036
+"Weekly med","siliques",-0.0555,0.064,0.0145,"bio15","Precipitation seasonality",0.075
+"Weekly max","survival",0.17,0.31,0.00586,"bio15","Precipitation seasonality",0.34
+"Weekly max","siliques",0.0199,0.59,0.00117,"bio15","Precipitation seasonality",0.63
+"Daily min","survival",0.55,0.0013,0.0563,"bio15","Precipitation seasonality",0.0023
+"Daily min","siliques",0.115,0.00067,0.0408,"bio15","Precipitation seasonality",0.00086
+"Daily med","survival",-0.116,0.45,0.00333,"bio15","Precipitation seasonality",0.45
+"Daily med","siliques",0.093,6e-04,0.0425,"bio15","Precipitation seasonality",0.00083
+"Daily max","survival",0.35,0.092,0.0194,"bio15","Precipitation seasonality",0.11
+"Daily max","siliques",0.131,2.7e-05,0.0621,"bio15","Precipitation seasonality",4.8e-05
+"-50% CA","survival",0.205,0.036,0.015,"bio16","Precipitation of wettest quarter",0.099
+"-50% CA","siliques",0.191,0.0029,0.031,"bio16","Precipitation of wettest quarter",0.0046
+"Natural CA","survival",0.283,0.0039,0.0288,"bio16","Precipitation of wettest quarter",0.051
+"Natural CA","siliques",0.197,0.0063,0.0292,"bio16","Precipitation of wettest quarter",0.0089
+"Monthly min","survival",0.315,0.094,0.0147,"bio16","Precipitation of wettest quarter",0.16
+"Monthly min","siliques",0.243,7.2e-08,0.0886,"bio16","Precipitation of wettest quarter",1e-06
+"Monthly med","survival",0.284,0.075,0.0152,"bio16","Precipitation of wettest quarter",0.15
+"Monthly med","siliques",0.191,0.00023,0.0465,"bio16","Precipitation of wettest quarter",0.00063
+"Monthly max","survival",0.35,0.02,0.025,"bio16","Precipitation of wettest quarter",0.07
+"Monthly max","siliques",0.171,0.0024,0.0335,"bio16","Precipitation of wettest quarter",0.0042
+"Biweekly min","survival",0.305,0.066,0.0181,"bio16","Precipitation of wettest quarter",0.15
+"Biweekly min","siliques",0.154,8.2e-05,0.0532,"bio16","Precipitation of wettest quarter",0.00038
+"Biweekly med","survival",0.375,0.11,0.0184,"bio16","Precipitation of wettest quarter",0.18
+"Biweekly med","siliques",0.127,0.00084,0.0394,"bio16","Precipitation of wettest quarter",0.002
+"Biweekly max","survival",0.0294,0.85,0.000194,"bio16","Precipitation of wettest quarter",0.91
+"Biweekly max","siliques",0.0262,0.56,0.00139,"bio16","Precipitation of wettest quarter",0.56
+"Weekly min","survival",0.318,0.13,0.0146,"bio16","Precipitation of wettest quarter",0.18
+"Weekly min","siliques",0.123,0.0091,0.0231,"bio16","Precipitation of wettest quarter",0.012
+"Weekly med","survival",0.27,0.14,0.0131,"bio16","Precipitation of wettest quarter",0.18
+"Weekly med","siliques",0.0646,0.021,0.0211,"bio16","Precipitation of wettest quarter",0.022
+"Weekly max","survival",0.158,0.36,0.00476,"bio16","Precipitation of wettest quarter",0.42
+"Weekly max","siliques",0.107,0.0022,0.035,"bio16","Precipitation of wettest quarter",0.0042
+"Daily min","survival",0.41,0.011,0.0328,"bio16","Precipitation of wettest quarter",0.051
+"Daily min","siliques",0.089,0.014,0.0215,"bio16","Precipitation of wettest quarter",0.016
+"Daily med","survival",0.0191,0.91,7.23e-05,"bio16","Precipitation of wettest quarter",0.91
+"Daily med","siliques",0.104,0.00015,0.0503,"bio16","Precipitation of wettest quarter",0.00054
+"Daily max","survival",0.624,0.0079,0.0478,"bio16","Precipitation of wettest quarter",0.051
+"Daily max","siliques",0.132,6.4e-05,0.0561,"bio16","Precipitation of wettest quarter",0.00038

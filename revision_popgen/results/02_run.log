@@ -1,0 +1,7 @@
+edge:       60 listed,        0 missing in VCF
+high_mutation_load:       60 listed,        0 missing in VCF
+high_polygenic_score:       57 listed,        0 missing in VCF
+low_mutation_load:       60 listed,        0 missing in VCF
+low_polygenic_score:       59 listed,        0 missing in VCF
+      30 results/vcftools/jobs.txt
+xargs: command line cannot be assembled, too long

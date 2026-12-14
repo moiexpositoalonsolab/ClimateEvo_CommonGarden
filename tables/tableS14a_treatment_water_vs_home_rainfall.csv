@@ -1,0 +1,6 @@
+"treatment_amount","total_water_DecApr_mm","pct_sites_DecApr_mean_below","pct_sites_driest_DecApr_below","pct_sites_wettest_DecApr_above","pct_sites_annual_below","pct_sites_growing_season_below"
+"50% reduction",116,6.12,56.7,99.2,0,3.67
+"Natural California",231,38.4,91.8,92.2,1.22,7.35
+"+200 mm (min)",431,84.1,98.4,44.5,10.2,46.1
+"+600 mm (med)",831,98.8,100,15.1,80,90.2
+"+1,200 mm (max)",1400,100,100,2.04,98.4,99.6

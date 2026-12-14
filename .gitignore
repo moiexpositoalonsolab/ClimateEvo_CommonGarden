@@ -2,3 +2,26 @@
 .Rhistory
 .RData
 .Ruserdata
+
+# WorldClim monthly rasters (~500 MB; only needed once to write data-external/worldclim21_monthly_tavg_prec_at_accessions.csv)
+data-external/worldclim_monthly/
+
+# macOS and R session files
+.DS_Store
+**/.DS_Store
+.RDataTmp*
+
+# Old files and working notes (not part of the published code)
+archive/
+revision_growth_season/
+revision_popgen/log.md
+revision_popgen/scripts/04_*
+revision_popgen/scripts/05_*
+revision_popgen/scripts/06_*
+revision_popgen/scripts/07_*
+revision_popgen/scripts/08_*
+revision_popgen/scripts/09_*
+
+# Illustrator files and the assembled Figure 1 PDF (over GitHub's 100 MB file limit)
+figs/*.ai
+figs/Figure1.pdf

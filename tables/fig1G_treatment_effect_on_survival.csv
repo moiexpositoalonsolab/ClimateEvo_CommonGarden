@@ -1,0 +1,2 @@
+"test","chisq","df","P","n_plants","n_zones","n_trays","n_accessions"
+"LRT: binomial GLMM survival ~ treatment (14 levels) vs intercept only; random: zone, tray, accession",61,13,3.5e-08,14231,27,243,245

@@ -1,0 +1,8 @@
+"measure","trmts_highload_worse_lowscore","trmts_highload_worse_highscore","sig_neg_slope_lowscore","sig_neg_slope_highscore","mean_cost_lowscore_pts","mean_cost_highscore_pts"
+"A. lyrata pN/pS",8,11,1,4,0.137652748520567,-4.6433092690309
+"LoF genes per 1k syn.",9,9,1,0,-2.81727202530069,-0.381858553193027
+"Missense pN/pS",7,10,1,0,-0.905159482550699,-2.41247884024258
+"Raw SnpSift N/S",12,10,4,0,-4.92253903217568,-0.825153058832801
+"Site-std. dN/dS",7,10,1,0,-0.912285597259383,-2.41247884024258
+"pN/pS all variants (previous)",12,10,1,2,-3.82648680065661,-3.16473184526621
+"pN/pS coding (used)",10,10,2,1,-1.13010177423486,-2.40202838589783

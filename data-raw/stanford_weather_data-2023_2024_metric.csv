@@ -1,0 +1,353 @@
+﻿station,date,relative_humidity,daily_temp_c,daily_rain_cm
+Stanford Met Tower,6/1/24,69,16.61111111,0
+Stanford Met Tower,5/31/24,69,19,0
+Stanford Met Tower,5/30/24,66,19.38888889,0
+Stanford Met Tower,5/29/24,61,18.33333333,0
+Stanford Met Tower,5/28/24,66,16.61111111,0
+Stanford Met Tower,5/27/24,76,14.94444444,0
+Stanford Met Tower,5/26/24,71,15.11111111,0
+Stanford Met Tower,5/25/24,78,13.55555556,0
+Stanford Met Tower,5/24/24,79,12.66666667,0
+Stanford Met Tower,5/23/24,65,15.38888889,0
+Stanford Met Tower,5/22/24,67,16.44444444,0
+Stanford Met Tower,5/21/24,62,17.77777778,0
+Stanford Met Tower,5/20/24,68,15.66666667,0
+Stanford Met Tower,5/19/24,66,15.55555556,0
+Stanford Met Tower,5/18/24,77,16.05555556,0
+Stanford Met Tower,5/17/24,77,15.94444444,0
+Stanford Met Tower,5/16/24,77,16.88888889,0
+Stanford Met Tower,5/15/24,82,16.5,0
+Stanford Met Tower,5/14/24,80,16.05555556,0.0508
+Stanford Met Tower,5/13/24,83,14.5,0
+Stanford Met Tower,5/12/24,83,15.83333333,0
+Stanford Met Tower,5/11/24,75,18.11111111,0.0254
+Stanford Met Tower,5/10/24,64,19.38888889,0
+Stanford Met Tower,5/9/24,53,19.11111111,0
+Stanford Met Tower,5/8/24,52,16.94444444,0
+Stanford Met Tower,5/7/24,65,14.55555556,0
+Stanford Met Tower,5/6/24,77,11.88888889,0
+Stanford Met Tower,5/5/24,73,10.61111111,0
+Stanford Met Tower,5/4/24,88,11,1.9812
+Stanford Met Tower,5/3/24,72,15.33333333,0
+Stanford Met Tower,5/2/24,70,15,0
+Stanford Met Tower,5/1/24,58,15.16666667,0
+Stanford Met Tower,4/30/24,70,12.83333333,0
+Stanford Met Tower,4/29/24,68,13.55555556,0
+Stanford Met Tower,4/28/24,72,14.27777778,0
+Stanford Met Tower,4/27/24,77,12.61111111,0
+Stanford Met Tower,4/26/24,76,13.16666667,0
+Stanford Met Tower,4/25/24,,-17.77777778,0
+Stanford Met Tower,4/24/24,68,15.05555556,0
+Stanford Met Tower,4/23/24,69,14.72222222,0
+Stanford Met Tower,4/22/24,75,16.88888889,0
+Stanford Met Tower,4/21/24,71,17.16666667,0
+Stanford Met Tower,4/20/24,64,15.83333333,0
+Stanford Met Tower,4/19/24,80,15,0
+Stanford Met Tower,4/18/24,76,16.44444444,0
+Stanford Met Tower,4/17/24,75,17.22222222,0
+Stanford Met Tower,4/16/24,73,15.5,0
+Stanford Met Tower,4/15/24,77,13.77777778,0
+Stanford Met Tower,4/14/24,78,11.88888889,0.254
+Stanford Met Tower,4/13/24,81,10.66666667,0.7366
+Stanford Met Tower,4/12/24,74,13.66666667,0
+Stanford Met Tower,4/11/24,72,16.72222222,0
+Stanford Met Tower,4/10/24,72,16.55555556,0
+Stanford Met Tower,4/9/24,65,15.44444444,0
+Stanford Met Tower,4/8/24,64,13,0
+Stanford Met Tower,4/7/24,73,10.44444444,0
+Stanford Met Tower,4/6/24,72,9.444444444,0
+Stanford Met Tower,4/5/24,72,9.333333333,0.0508
+Stanford Met Tower,4/4/24,81,8.555555556,1.4986
+Stanford Met Tower,4/3/24,76,13.5,0
+Stanford Met Tower,4/2/24,75,14.44444444,0
+Stanford Met Tower,4/1/24,67,13.88888889,0
+Stanford Met Tower,3/31/24,83,11.77777778,0
+Stanford Met Tower,3/30/24,82,11.5,0.8382
+Stanford Met Tower,3/29/24,89,10.22222222,1.0922
+Stanford Met Tower,3/28/24,77,12,0.0254
+Stanford Met Tower,3/27/24,85,11.72222222,0.4064
+Stanford Met Tower,3/26/24,76,12.27777778,0
+Stanford Met Tower,3/25/24,74,12.38888889,0
+Stanford Met Tower,3/24/24,81,11.83333333,0.3048
+Stanford Met Tower,3/23/24,87,11.5,0.9906
+Stanford Met Tower,3/22/24,80,14.11111111,0.6858
+Stanford Met Tower,3/21/24,76,14.33333333,0
+Stanford Met Tower,3/20/24,76,12.5,0
+Stanford Met Tower,3/19/24,80,14,0
+Stanford Met Tower,3/18/24,77,12.72222222,0
+Stanford Met Tower,3/17/24,68,12.77777778,0
+Stanford Met Tower,3/16/24,61,14,0
+Stanford Met Tower,3/15/24,40,16.61111111,0
+Stanford Met Tower,3/14/24,39,15.55555556,0
+Stanford Met Tower,3/13/24,65,12.88888889,0
+Stanford Met Tower,3/12/24,77,13.16666667,0.0762
+Stanford Met Tower,3/11/24,77,12.55555556,1.016
+Stanford Met Tower,3/10/24,73,12.83333333,0
+Stanford Met Tower,3/9/24,80,12.16666667,0
+Stanford Met Tower,3/8/24,72,11.5,0
+Stanford Met Tower,3/7/24,82,10.66666667,0
+Stanford Met Tower,3/6/24,93,11.72222222,0.7874
+Stanford Met Tower,3/5/24,82,12.22222222,0
+Stanford Met Tower,3/4/24,79,10.94444444,0.0508
+Stanford Met Tower,3/3/24,86,9.166666667,0.3556
+Stanford Met Tower,3/2/24,80,10.05555556,1.1176
+Stanford Met Tower,3/1/24,82,12.66666667,1.6002
+Stanford Met Tower,2/29/24,83,13,0.635
+Stanford Met Tower,2/28/24,67,11.27777778,0
+Stanford Met Tower,2/27/24,72,10.16666667,0
+Stanford Met Tower,2/26/24,85,11.94444444,0.1016
+Stanford Met Tower,2/25/24,77,12.5,0
+Stanford Met Tower,2/24/24,72,13.72222222,0
+Stanford Met Tower,2/23/24,80,11.77777778,0
+Stanford Met Tower,2/22/24,86,10.94444444,0
+Stanford Met Tower,2/21/24,86,10.72222222,0
+Stanford Met Tower,2/20/24,89,12.44444444,0.508
+Stanford Met Tower,2/19/24,83,14.33333333,2.0066
+Stanford Met Tower,2/18/24,85,14.33333333,0.6858
+Stanford Met Tower,2/17/24,89,12.77777778,0.8382
+Stanford Met Tower,2/16/24,86,11.72222222,0
+Stanford Met Tower,2/15/24,84,12.16666667,0.0254
+Stanford Met Tower,2/14/24,89,11.55555556,0.4318
+Stanford Met Tower,2/13/24,84,10.16666667,0
+Stanford Met Tower,2/12/24,85,9.666666667,0
+Stanford Met Tower,2/11/24,83,9,0
+Stanford Met Tower,2/10/24,74,9.444444444,0
+Stanford Met Tower,2/9/24,84,7.944444444,0
+Stanford Met Tower,2/8/24,82,8.277777778,0
+Stanford Met Tower,2/7/24,78,10.11111111,1.0414
+Stanford Met Tower,2/6/24,84,9.555555556,0
+Stanford Met Tower,2/5/24,84,11.88888889,0.6096
+Stanford Met Tower,2/4/24,88,12.83333333,3.1496
+Stanford Met Tower,2/3/24,88,10.16666667,1.2192
+Stanford Met Tower,2/2/24,88,10.44444444,0.8636
+Stanford Met Tower,2/1/24,90,11.88888889,0.4064
+Stanford Met Tower,1/31/24,78,14.44444444,2.8956
+Stanford Met Tower,1/30/24,74,14.5,0
+Stanford Met Tower,1/29/24,81,13.61111111,0
+Stanford Met Tower,1/28/24,82,14.55555556,0
+Stanford Met Tower,1/27/24,84,13.22222222,0
+Stanford Met Tower,1/26/24,82,12.16666667,0
+Stanford Met Tower,1/25/24,86,11.61111111,0
+Stanford Met Tower,1/24/24,88,14.11111111,1.2954
+Stanford Met Tower,1/23/24,90,13,0.0254
+Stanford Met Tower,1/22/24,93,13.88888889,3.81
+Stanford Met Tower,1/21/24,83,14.77777778,0.8128
+Stanford Met Tower,1/20/24,89,13.55555556,0.4826
+Stanford Met Tower,1/19/24,91,11.55555556,0.127
+Stanford Met Tower,1/18/24,88,10.22222222,0
+Stanford Met Tower,1/17/24,90,11.88888889,0
+Stanford Met Tower,1/16/24,92,11.11111111,0.6604
+Stanford Met Tower,1/15/24,89,10.44444444,0
+Stanford Met Tower,1/14/24,88,12.05555556,0.0762
+Stanford Met Tower,1/13/24,90,10.55555556,0.508
+Stanford Met Tower,1/12/24,82,7.777777778,0
+Stanford Met Tower,1/11/24,69,7.388888889,0
+Stanford Met Tower,1/10/24,86,9.111111111,0.4572
+Stanford Met Tower,1/9/24,83,10.16666667,0
+Stanford Met Tower,1/8/24,77,7.277777778,0
+Stanford Met Tower,1/7/24,77,6.166666667,0
+Stanford Met Tower,1/6/24,80,8.388888889,0.2286
+Stanford Met Tower,1/5/24,85,11,0.0254
+Stanford Met Tower,1/4/24,84,9.555555556,0
+Stanford Met Tower,1/3/24,86,10.66666667,0.635
+Stanford Met Tower,1/2/24,87,10.94444444,0.9144
+Stanford Met Tower,1/1/24,89,10.33333333,0
+Stanford Met Tower,12/31/23,93,10.61111111,0
+Stanford Met Tower,12/30/23,94,12.16666667,0.9652
+Stanford Met Tower,12/29/23,88,15.61111111,1.7018
+Stanford Met Tower,12/28/23,91,14.83333333,0.0254
+Stanford Met Tower,12/27/23,84,13.94444444,0.3302
+Stanford Met Tower,12/26/23,87,9.777777778,0
+Stanford Met Tower,12/25/23,86,8.777777778,0
+Stanford Met Tower,12/24/23,86,7.5,0
+Stanford Met Tower,12/23/23,75,9.166666667,0
+Stanford Met Tower,12/22/23,90,12.16666667,0
+Stanford Met Tower,12/21/23,91,11.77777778,0
+Stanford Met Tower,12/20/23,91,13.33333333,1.8034
+Stanford Met Tower,12/19/23,88,16.16666667,0.635
+Stanford Met Tower,12/18/23,95,14.22222222,1.6002
+Stanford Met Tower,12/17/23,86,10.88888889,0.127
+Stanford Met Tower,12/16/23,71,10.05555556,0
+Stanford Met Tower,12/15/23,77,9.388888889,0
+Stanford Met Tower,12/14/23,81,8.555555556,0
+Stanford Met Tower,12/13/23,82,9.111111111,0
+Stanford Met Tower,12/12/23,88,10.33333333,0.0254
+Stanford Met Tower,12/11/23,,-17.77777778,0
+Stanford Met Tower,12/10/23,78,7.222222222,0
+Stanford Met Tower,12/9/23,66,7.555555556,0
+Stanford Met Tower,12/8/23,83,7.055555556,0
+Stanford Met Tower,12/7/23,89,10,0.1016
+Stanford Met Tower,12/6/23,89,11.5,0.254
+Stanford Met Tower,12/5/23,90,10.94444444,0
+Stanford Met Tower,12/4/23,90,11,0
+Stanford Met Tower,12/3/23,88,12.61111111,0
+Stanford Met Tower,12/2/23,88,13.33333333,0.1524
+Stanford Met Tower,12/1/23,75,10.94444444,0
+Stanford Met Tower,11/30/23,72,12.55555556,0
+Stanford Met Tower,11/29/23,87,11.16666667,0.1778
+Stanford Met Tower,11/28/23,70,8.888888889,0.0508
+Stanford Met Tower,11/27/23,68,7.666666667,0
+Stanford Met Tower,11/26/23,68,7.666666667,0
+Stanford Met Tower,11/25/23,61,7.5,0
+Stanford Met Tower,11/24/23,61,7.888888889,0
+Stanford Met Tower,11/23/23,68,12,0
+Stanford Met Tower,11/22/23,69,11.33333333,0
+Stanford Met Tower,11/21/23,73,9.777777778,0
+Stanford Met Tower,11/20/23,62,10.55555556,0
+Stanford Met Tower,11/19/23,75,11.16666667,0
+Stanford Met Tower,11/18/23,90,15.38888889,0.762
+Stanford Met Tower,11/17/23,88,14.66666667,0.1778
+Stanford Met Tower,11/16/23,86,14.66666667,0.0762
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,

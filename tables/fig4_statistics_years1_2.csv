@@ -1,0 +1,34 @@
+"statistic","value"
+"n trays",136
+"trays declining (N2 < N1)",5
+"trays with < 15 plants in year 2",1
+"median fold change N2/N1",8.45546995377504
+"treatment effect F",47.8233397020625
+"treatment effect df_resid",128
+"treatment effect P",9.04511207146859e-33
+"treatment R2",0.723400757041612
+"precip slope per 100 mm",0.13526953579988
+"precip slope SE",0.0193249545090862
+"precip P",1.11627091654133e-10
+"precip R2",0.267744646490269
+"risk (low - high) estimate | trmt",0.501755786302448
+"risk SE",0.102993474666132
+"risk t",4.87172403813893
+"risk P",3.23085718534049e-06
+"risk df",127
+"risk estimate | trmt + logN1",0.560230843702126
+"risk SE | logN1",0.1074937518719
+"risk P | logN1",7.42530513976769e-07
+"risk x trmt F",1.36758569765406
+"risk x trmt P",0.225205464842908
+"Welch t",-2.5162114764422
+"Welch df",122.721872750296
+"Welch P",0.0131529965178463
+"mean log_lambda low-risk",2.40381306556137
+"mean log_lambda high-risk",1.88902900169282
+"dry var ratio (high/low)",0.982131723248182
+"dry var F-test P",0.976554728450895
+"dry Fligner P",0.663490750834109
+"all-trmt resid var ratio (high/low)",1.32927947566626
+"all-trmt var F-test P",0.243378248777168
+"all-trmt Fligner P",0.219204293401563

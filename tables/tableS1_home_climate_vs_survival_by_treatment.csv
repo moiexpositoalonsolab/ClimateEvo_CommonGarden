@@ -1,0 +1,29 @@
+"predictor","treatment","estimate_log_odds_per_SD","se","t","df","P","P_BH"
+"Home-site rainfall variability (mean monthly CV, Nov-May)","-50% CA",0.749,0.205,3.65,240,0.00033,0.0046
+"Home-site rainfall variability (mean monthly CV, Nov-May)","Natural CA",0.631,0.194,3.25,240,0.0013,0.0094
+"Home-site rainfall variability (mean monthly CV, Nov-May)","Monthly min",0.11,0.363,0.304,240,0.76,0.82
+"Home-site rainfall variability (mean monthly CV, Nov-May)","Monthly med",0.655,0.444,1.48,240,0.14,0.53
+"Home-site rainfall variability (mean monthly CV, Nov-May)","Monthly max",0.28,0.282,0.993,240,0.32,0.55
+"Home-site rainfall variability (mean monthly CV, Nov-May)","Biweekly min",0.218,0.385,0.567,240,0.57,0.73
+"Home-site rainfall variability (mean monthly CV, Nov-May)","Biweekly med",0.627,0.512,1.22,240,0.22,0.55
+"Home-site rainfall variability (mean monthly CV, Nov-May)","Biweekly max",0.344,0.35,0.983,240,0.33,0.55
+"Home-site rainfall variability (mean monthly CV, Nov-May)","Weekly min",0.00201,0.273,0.00737,240,0.99,0.99
+"Home-site rainfall variability (mean monthly CV, Nov-May)","Weekly med",0.389,0.348,1.12,240,0.27,0.55
+"Home-site rainfall variability (mean monthly CV, Nov-May)","Weekly max",0.287,0.307,0.935,240,0.35,0.55
+"Home-site rainfall variability (mean monthly CV, Nov-May)","Daily min",0.111,0.227,0.49,240,0.62,0.73
+"Home-site rainfall variability (mean monthly CV, Nov-May)","Daily med",0.255,0.384,0.666,240,0.51,0.71
+"Home-site rainfall variability (mean monthly CV, Nov-May)","Daily max",0.554,0.384,1.44,240,0.15,0.53
+"Home-site total rainfall (Nov-May, log mm)","-50% CA",0.0697,0.108,0.646,240,0.52,0.73
+"Home-site total rainfall (Nov-May, log mm)","Natural CA",0.141,0.105,1.35,240,0.18,0.52
+"Home-site total rainfall (Nov-May, log mm)","Monthly min",0.278,0.228,1.22,240,0.22,0.52
+"Home-site total rainfall (Nov-May, log mm)","Monthly med",0.191,0.214,0.89,240,0.37,0.65
+"Home-site total rainfall (Nov-May, log mm)","Monthly max",0.266,0.156,1.71,240,0.089,0.42
+"Home-site total rainfall (Nov-May, log mm)","Biweekly min",0.212,0.192,1.1,240,0.27,0.54
+"Home-site total rainfall (Nov-May, log mm)","Biweekly med",0.311,0.235,1.32,240,0.19,0.52
+"Home-site total rainfall (Nov-May, log mm)","Biweekly max",-0.0964,0.19,-0.508,240,0.61,0.78
+"Home-site total rainfall (Nov-May, log mm)","Weekly min",0.175,0.221,0.79,240,0.43,0.67
+"Home-site total rainfall (Nov-May, log mm)","Weekly med",-0.0173,0.183,-0.0944,240,0.92,0.97
+"Home-site total rainfall (Nov-May, log mm)","Weekly max",0.00678,0.181,0.0375,240,0.97,0.97
+"Home-site total rainfall (Nov-May, log mm)","Daily min",0.308,0.146,2.1,240,0.036,0.25
+"Home-site total rainfall (Nov-May, log mm)","Daily med",-0.0653,0.201,-0.325,240,0.75,0.87
+"Home-site total rainfall (Nov-May, log mm)","Daily max",0.404,0.172,2.35,240,0.02,0.25

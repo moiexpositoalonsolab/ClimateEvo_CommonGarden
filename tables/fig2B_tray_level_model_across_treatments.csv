@@ -1,0 +1,5 @@
+"pair","treatments","comparison","n_trays","log_odds","se","t","P","odds_ratio","OR_low95","OR_high95","dispersion","pop_x_trmt_F","pop_x_trmt_P"
+"adaptation score","all 14 treatments","high polygenic score vs low polygenic score",108,1.38,0.191,7.21,1.5e-10,3.97,2.73,5.78,4.28,1.26,0.25
+"adaptation score","7 driest treatments","high polygenic score vs low polygenic score",52,1.59,0.298,5.33,3.3e-06,4.9,2.73,8.79,7.07,0.778,0.59
+"mutation load","all 14 treatments","low mutation load vs high mutation load",108,0.778,0.17,4.58,1.5e-05,2.18,1.56,3.04,4.55,1.26,0.26
+"mutation load","7 driest treatments","low mutation load vs high mutation load",52,1.11,0.231,4.81,1.8e-05,3.04,1.93,4.78,5.55,0.62,0.71

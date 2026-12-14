@@ -1,0 +1,11 @@
+"pair","comparison","frequency_group","n_trays","mean_surv_1","mean_surv_2","W","P","P_BH"
+"adaptation score","high polygenic score vs low polygenic score","California (-50% CA + Natural CA)","8 vs 8",0.711,0.386,54,0.024,0.04
+"adaptation score","high polygenic score vs low polygenic score","Monthly","10 vs 10",0.963,0.749,95,0.00071,0.0036
+"adaptation score","high polygenic score vs low polygenic score","Biweekly","12 vs 12",0.965,0.898,118,0.0087,0.022
+"adaptation score","high polygenic score vs low polygenic score","Weekly","12 vs 12",0.959,0.894,95.5,0.18,0.18
+"adaptation score","high polygenic score vs low polygenic score","Daily","12 vs 12",0.972,0.948,103,0.077,0.096
+"mutation load","low mutation load vs high mutation load","California (-50% CA + Natural CA)","8 vs 8",0.612,0.421,44.5,0.21,0.34
+"mutation load","low mutation load vs high mutation load","Monthly","10 vs 10",0.926,0.735,99.5,0.00021,0.001
+"mutation load","low mutation load vs high mutation load","Biweekly","12 vs 12",0.968,0.888,123,0.0033,0.0084
+"mutation load","low mutation load vs high mutation load","Weekly","12 vs 12",0.926,0.938,61.5,0.56,0.7
+"mutation load","low mutation load vs high mutation load","Daily","12 vs 12",0.931,0.924,77.5,0.77,0.77
